@@ -2,7 +2,7 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/navicoreco/navicoreco/main/assets/logo.png" alt="NAVICORE" height="72" />
+<img src="https://raw.githubusercontent.com/navicoreone/navicoreone/main/assets/logo.png" alt="NAVICORE" height="72" />
 
 <br />
 <br />
