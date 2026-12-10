@@ -77,8 +77,10 @@ Our work is grounded in engineering discipline: code review, structured delivery
 
 **Cloud & Infrastructure**
 
+**Cloud & Infrastructure**
+
 <img src="https://skillicons.dev/icons?i=aws,vercel,cloudflare,docker" alt="AWS, Vercel, Cloudflare, Docker" />
-&nbsp;
+
 [![Railway](https://img.shields.io/badge/Railway-111C2D?style=flat-square&logo=railway&logoColor=white)](https://railway.com)&nbsp;
 [![Render](https://img.shields.io/badge/Render-111C2D?style=flat-square)](https://render.com)
 
